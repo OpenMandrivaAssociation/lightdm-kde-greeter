@@ -2,7 +2,7 @@
 
 Summary:	LightDM KDE Greeter
 Name:		lightdm-kde-greeter
-Version:	6.1.0
+Version:	6.1.6
 Release:	1
 Group:		System/X11
 License:	GPLv3+
@@ -48,7 +48,7 @@ Requires(post,postun):	update-alternatives
 A LightDM greeter that uses the KDE toolkit.
 
 %prep
-%autosetup -n lightdm-kde-greeter-v%{version} -p1
+%autosetup -n lightdm-kde-greeter-v6.1.6 -p1
 sed 's/sbin/bin/' -i greeter/CMakeLists.txt
 
 %build
