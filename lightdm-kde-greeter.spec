@@ -41,6 +41,7 @@ BuildRequires:  cmake(plasmaquick)
 BuildRequires:	qt6-qtbase-theme-gtk3
 BuildRequires:  pkgconfig(gtk+-2.0)
 BuildRequires:  pkgconfig(liblightdm-gobject-1)
+BuildRequires:	pkgconfig(libei-1.0)
 BuildRequires:	atomic-devel
 
 Provides:	lightdm-greeter
