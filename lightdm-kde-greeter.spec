@@ -10,6 +10,7 @@ URL:	 	https://projects.kde.org/projects/playground/base/lightdm
 Source0: 	https://invent.kde.org/plasma/lightdm-kde-greeter/-/archive/v%{version}/lightdm-kde-greeter-v%{version}.tar.bz2
 Source1:	lightdm-kde-greeter.conf
 
+BuildRequires:	make
 BuildRequires:	gettext
 BuildRequires:	intltool
 BuildRequires:	pkgconfig(liblightdm-qt5-3)
