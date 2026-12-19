@@ -6,7 +6,7 @@ Version:	6.1.6
 Release:	1
 Group:		System/X11
 License:	GPLv3+
-URL:	 	https://projects.kde.org/projects/playground/base/lightdm
+URL:	 	https://invent.kde.org/plasma/lightdm-kde-greeter
 Source0: 	https://invent.kde.org/plasma/lightdm-kde-greeter/-/archive/v%{version}/lightdm-kde-greeter-v%{version}.tar.bz2
 Source1:	lightdm-kde-greeter.conf
 
